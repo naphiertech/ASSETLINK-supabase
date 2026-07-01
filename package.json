@@ -14,6 +14,10 @@
     "install:all": "npm install && npm install --prefix dashboard && npx pnpm --dir landing install",
     "supabase:login": "supabase login",
     "supabase:gen": "supabase gen types typescript --project-id nqdxmhagarofkdqtwohj > dashboard/src/types/supabase.ts && copy /Y dashboard\\src\\types\\supabase.ts landing\\lib\\supabase-types.ts",
+    "build:dashboard:cap": "npm run build:cap --prefix dashboard",
+    "cap:sync:dashboard": "npm run cap:sync --prefix dashboard",
+    "cap:open:android": "npm run cap:open:android --prefix dashboard",
+    "cap:open:ios": "npm run cap:open:ios --prefix dashboard",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
