@@ -4,6 +4,20 @@ AssetLink is a three-tier, QR-enabled asset management and repair tracking syste
 
 ---
 
+## 📖 Technical Documentation
+
+Comprehensive, technology-agnostic engineering documentation is available in the [`docs/`](file:///c:/Users/NaphierNODE/Documents/ASSETLINK-supabase/docs/README.md) directory:
+
+- 🏛️ [System Architecture](file:///c:/Users/NaphierNODE/Documents/ASSETLINK-supabase/docs/architecture.md)
+- 📁 [Folder Structure](file:///c:/Users/NaphierNODE/Documents/ASSETLINK-supabase/docs/folder_structure.md)
+- 🗄️ [Database Schema & Types](file:///c:/Users/NaphierNODE/Documents/ASSETLINK-supabase/docs/database.md)
+- 🔑 [Authentication Lifecycle](file:///c:/Users/NaphierNODE/Documents/ASSETLINK-supabase/docs/authentication.md)
+- 🛡️ [Authorization & RBAC](file:///c:/Users/NaphierNODE/Documents/ASSETLINK-supabase/docs/authorization.md)
+- 📱 [Capacitor Deployment](file:///c:/Users/NaphierNODE/Documents/ASSETLINK-supabase/docs/deployment.md)
+- ⚙️ [Developer Setup & Scripts](file:///c:/Users/NaphierNODE/Documents/ASSETLINK-supabase/docs/development.md)
+
+---
+
 ## 🏗️ Architecture
 
 The project is structured as a **monorepo** with three distinct services working together:
