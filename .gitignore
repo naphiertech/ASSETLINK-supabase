@@ -50,3 +50,6 @@ supabase-key.txt
 backend/config.local.js
 dashboard/.env.local
 landing/.env.local
+
+# Dashboard build output
+dashboard/dist/
